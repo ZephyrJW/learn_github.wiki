@@ -14,3 +14,7 @@
 `git config --global user.email email_address` 
 ### Check specified config
 `git config <key>`
+## Manpage 
+`git help <verb>` or  
+`git <verb> --help` or  
+`man git-<verb>`  
